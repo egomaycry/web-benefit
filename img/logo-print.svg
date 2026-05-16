@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" width="220" height="60">
+  <g transform="translate(6,6)">
+    <rect x="0" y="0" width="48" height="48" rx="6" fill="#7B1FA2"/>
+    <rect x="10" y="14" width="28" height="8" rx="1" fill="#fff"/>
+    <rect x="14" y="22" width="20" height="14" fill="#fff"/>
+    <rect x="6" y="22" width="36" height="10" rx="2" fill="#fff"/>
+    <circle cx="38" cy="27" r="1.5" fill="#7B1FA2"/>
+  </g>
+  <text x="64" y="26" font-family="Montserrat, sans-serif" font-weight="800" font-size="18" fill="#111">Бенефит</text>
+  <text x="64" y="46" font-family="Montserrat, sans-serif" font-weight="900" font-size="20" fill="#7B1FA2">ПРИНТ</text>
+</svg>

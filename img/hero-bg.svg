@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 600" width="1440" height="600" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#A81F1F"/>
+      <stop offset="0.5" stop-color="#1a1a1a"/>
+      <stop offset="1" stop-color="#D42B2B"/>
+    </linearGradient>
+    <pattern id="grid" x="0" y="0" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M0 0 L60 0 M0 0 L0 60" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="600" fill="url(#bg)"/>
+  <rect width="1440" height="600" fill="url(#grid)"/>
+  <g opacity="0.08">
+    <circle cx="200" cy="150" r="80" fill="#fff"/>
+    <circle cx="1240" cy="450" r="120" fill="#fff"/>
+    <circle cx="800" cy="100" r="50" fill="#fff"/>
+  </g>
+  <g opacity="0.1" stroke="#fff" stroke-width="2" fill="none">
+    <path d="M50 500 L100 480 L150 500 L200 480 L250 500"/>
+    <path d="M1100 100 L1150 80 L1200 100 L1250 80 L1300 100"/>
+  </g>
+</svg>

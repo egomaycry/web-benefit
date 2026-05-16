@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" width="220" height="60">
+  <g transform="translate(6,6)">
+    <rect x="0" y="0" width="48" height="48" rx="6" fill="#558B2F"/>
+    <path d="M24 8 Q12 16 12 28 Q12 36 24 38 Q36 36 36 28 Q36 16 24 8 Z" fill="#fff"/>
+    <path d="M24 12 L24 38 M18 18 L24 22 M30 18 L24 22 M18 26 L24 30 M30 26 L24 30" stroke="#558B2F" stroke-width="1.5"/>
+  </g>
+  <text x="64" y="26" font-family="Montserrat, sans-serif" font-weight="800" font-size="18" fill="#111">Бенефит</text>
+  <text x="64" y="46" font-family="Montserrat, sans-serif" font-weight="900" font-size="20" fill="#558B2F">АГРО</text>
+</svg>

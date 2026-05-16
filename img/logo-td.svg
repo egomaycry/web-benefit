@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 60" width="220" height="60">
+  <g transform="translate(6,6)">
+    <rect x="0" y="0" width="48" height="48" rx="6" fill="#D42B2B"/>
+    <path d="M24 8 L8 22 L8 40 L18 40 L18 28 L30 28 L30 40 L40 40 L40 22 Z" fill="#fff"/>
+  </g>
+  <text x="64" y="26" font-family="Montserrat, sans-serif" font-weight="800" font-size="14" fill="#fff">Торговый Дом</text>
+  <text x="64" y="46" font-family="Montserrat, sans-serif" font-weight="900" font-size="20" fill="#D42B2B">BENEFIT</text>
+</svg>
